@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<body style="margin:0;background:#111;overflow:hidden">
+
+<canvas id="canvas"></canvas>
+
+<script>
+const canvas = document.getElementById("canvas");
+const ctx = canvas.getContext("2d");
+
+function resize() {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+}
+
+window.addEventListener("resize", resize);
+resize();
+
+let angle = 0;
+
+function draw() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  // Always centered
+  const cx = canvas.width / 2;
+  const cy = canvas.height / 2;
+
+  // Large, but with some margin
+  const radius = Math.min(canvas.width, canvas.height) * 0.4;
+
+  const sides = 13;
+  const points = [];
+
+  // Create vertices
+  for (let i = 0; i < sides; i++) {
+    const a = angle + i * Math.PI * 2 / sides;
+
+    points.push({
+      x: cx + Math.cos(a) * radius,
+      y: cy + Math.sin(a) * radius
+    });
+  }
+
+  // Connect every vertex to every other vertex
+  ctx.strokeStyle = "#00ff66";
+  ctx.lineWidth = 1;
+
+  for (let i = 0; i < points.length; i++) {
+    for (let j = i + 1; j < points.length; j++) {
+      ctx.beginPath();
+      ctx.moveTo(points[i].x, points[i].y);
+      ctx.lineTo(points[j].x, points[j].y);
+      ctx.stroke();
+    }
+  }
+
+  // Spin
+  angle += 0.01;
+
+  requestAnimationFrame(draw);
+}
+
+draw();
+</script>
+
+</body>
+</html>

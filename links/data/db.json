@@ -1,0 +1,450 @@
+[
+  {
+    "id": "db",
+    "sub_id": "Icons",
+    "title": "EmojiDB",
+    "url": "https://emojidb.org/",
+    "icon": "https://external-content.duckduckgo.com/ip3/emojidb.org.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Icons",
+    "title": "Lucide",
+    "url": "https://lucide.dev/",
+    "icon": "https://external-content.duckduckgo.com/ip3/lucide.dev.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Icons",
+    "title": "Flaticon",
+    "url": "https://www.flaticon.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.flaticon.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Tech",
+    "title": "Plimg",
+    "url": "https://www.pling.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.pling.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Icons",
+    "title": "Icons8",
+    "url": "https://icons8.com/icons",
+    "icon": "https://external-content.duckduckgo.com/ip3/icons8.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Images",
+    "title": "Unsplash",
+    "url": "https://unsplash.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/unsplash.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Images",
+    "title": "WallHaven",
+    "url": "https://wallhaven.cc/",
+    "icon": "https://external-content.duckduckgo.com/ip3/wallhaven.cc.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Icons",
+    "title": "Tabler",
+    "url": "https://tabler.io/icons",
+    "icon": "https://external-content.duckduckgo.com/ip3/tabler.io.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Images",
+    "title": "Wallpaper Cave",
+    "url": "https://wallpapercave.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/wallpapercave.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Images",
+    "title": "Wallpaper Access",
+    "url": "https://wallpaperaccess.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/wallpaperaccess.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Tech",
+    "title": "LibRedirect",
+    "url": "https://libredirect.github.io/",
+    "icon": "https://external-content.duckduckgo.com/ip3/libredirect.github.io.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Tech",
+    "title": "Product Hunt",
+    "url": "https://www.producthunt.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.producthunt.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Tech",
+    "title": "Tool Finder",
+    "url": "https://toolfinder.co/",
+    "icon": "https://external-content.duckduckgo.com/ip3/toolfinder.co.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Icons",
+    "title": "Nerd Icons",
+    "url": "https://www.nerdfonts.com/cheat-sheet",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.nerdfonts.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Icons",
+    "title": "SVG Repo",
+    "url": "https://www.svgrepo.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.svgrepo.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Tech",
+    "title": "OpenAPK",
+    "url": "https://www.openapk.net/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.openapk.net.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Programming Languages",
+    "title": "W3Schools",
+    "url": "https://www.w3schools.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.w3schools.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Programming Languages",
+    "title": "Interactive Tutorials by Ron Reiter ",
+    "url": "https://github.com/ronreiter/interactive-tutorials",
+    "icon": "https://external-content.duckduckgo.com/ip3/github.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Programming Languages",
+    "title": "Mozilla Web Dev",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/What_is_CSS",
+    "icon": "https://external-content.duckduckgo.com/ip3/developer.mozilla.org.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Programming Languages",
+    "title": "Devdocs",
+    "url": "https://www.devdocs.io",
+    "icon": "https://external-content.duckduckgo.com/ip3/devdocs.io.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Programming Languages",
+    "title": "Plangs!",
+    "url": "https://plangs.page/",
+    "icon": "https://external-content.duckduckgo.com/ip3/plangs.page.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Programming Languages",
+    "title": "Languish",
+    "url": "https://tjpalmer.github.io/languish/",
+    "icon": "https://external-content.duckduckgo.com/ip3/github.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Books & Articles",
+    "title": "Anna's Archive",
+    "url": "https://annas-archive.gd",
+    "icon": "https://external-content.duckduckgo.com/ip3/annas-archive.org.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Books & Articles",
+    "title": "Libgen Archive",
+    "url": "https://libgen.vc",
+    "icon": "https://external-content.duckduckgo.com/ip3/libgen.vc.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Books & Articles",
+    "title": "Sci-Hub",
+    "url": "https://sci-hub.st",
+    "icon": "https://external-content.duckduckgo.com/ip3/sci-hub.st.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "WSAVA",
+    "url": "https://wsava.org/",
+    "icon": "https://external-content.duckduckgo.com/ip3/wsava.org.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/",
+    "icon": "https://external-content.duckduckgo.com/ip3/pubmed.ncbi.nlm.nih.gov.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "Virginia Tech",
+    "url": "https://guides.lib.vt.edu/oer/vetmed",
+    "icon": "https://external-content.duckduckgo.com/ip3/guides.lib.vt.edu.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "Vin",
+    "url": "https://www.vin.com/apputil/content/defaultadv1.aspx?pId=19840",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.vin.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "BioMedCentral",
+    "url": "https://www.biomedcentral.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.biomedcentral.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "Britannica",
+    "url": "https://www.britannica.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.britannica.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "MDPI",
+    "url": "https://www.mdpi.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.mdpi.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "Microbiology Research",
+    "url": "https://www.microbiologyresearch.org/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.microbiologyresearch.org.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "Nature",
+    "url": "https://www.nature.com/srep/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.nature.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "PLOS",
+    "url": "https://journals.plos.org/plosone/",
+    "icon": "https://external-content.duckduckgo.com/ip3/journals.plos.org.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "PNAS",
+    "url": "https://www.pnas.org/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.pnas.org.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "SciElo",
+    "url": "https://scielo.org/",
+    "icon": "https://external-content.duckduckgo.com/ip3/scielo.org.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "AAHA Guidelines",
+    "url": "https://www.aaha.org/for-veterinary-professionals/aaha-guidelines/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.aaha.org.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "VetLit",
+    "url": "https://vetlit.org/consensus-statements-and-guidelines/",
+    "icon": "https://external-content.duckduckgo.com/ip3/vetlit.org.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "Google Scholar",
+    "url": "https://scholar.google.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/scholar.google.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "MedLinePlus",
+    "url": "https://medlineplus.gov/",
+    "icon": "https://external-content.duckduckgo.com/ip3/medlineplus.gov.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "CDC",
+    "url": "https://www.cdc.gov/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.cdc.gov.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "eMedicineHealth",
+    "url": "https://www.emedicinehealth.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.emedicinehealth.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "Merck Manuals",
+    "url": "https://www.merckmanuals.com/professional",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.merckmanuals.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "WikiMSK",
+    "url": "https://wikimsk.org/wiki/Main_Page",
+    "icon": "https://external-content.duckduckgo.com/ip3/wikimsk.org.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "StatPearls",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK430685/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.ncbi.nlm.nih.gov.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "SageJournals",
+    "url": "https://journals.sagepub.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/journals.sagepub.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "FioCruz",
+    "url": "https://campusvirtual.fiocruz.br/portal/?q=inscricao-selecao&field_unidades_target_id_entityreference_filter=All",
+    "icon": "https://external-content.duckduckgo.com/ip3/campusvirtual.fiocruz.br.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Veterinary Medicine",
+    "title": "CPT Cursos",
+    "url": "https://www.cptcursospresenciais.com.br/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.cptcursospresenciais.com.br.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Vet Digital Labs",
+    "title": "Fox Valley - Library",
+    "url": "https://library.fvtc.edu/VetTech/Start",
+    "icon": "https://external-content.duckduckgo.com/ip3/library.fvtc.edu.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Vet Digital Labs",
+    "title": "Necropsy Show and Tell",
+    "url": "https://secure.vet.cornell.edu/nst/toc.html",
+    "icon": "https://external-content.duckduckgo.com/ip3/secure.vet.cornell.edu.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Vet Digital Labs",
+    "title": "Histology Guide",
+    "url": "https://histologyguide.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/histologyguide.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Vet Digital Labs",
+    "title": "Horse Dissecation",
+    "url": "https://secure.vet.cornell.edu/oed/Horsedissection/",
+    "icon": "https://external-content.duckduckgo.com/ip3/secure.vet.cornell.edu.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Vet Digital Labs",
+    "title": "Pathology Atlas",
+    "url": "https://www.pathologyatlas.ca/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.pathologyatlas.ca.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Vet Digital Labs",
+    "title": "WebPathology",
+    "url": "https://www.webpathology.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.webpathology.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Vet Digital Labs",
+    "title": "LibrePathology",
+    "url": "https://librepathology.org/",
+    "icon": "https://external-content.duckduckgo.com/ip3/librepathology.org.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Vet Digital Labs",
+    "title": "Radiopaedia",
+    "url": "https://radiopaedia.org",
+    "icon": "https://external-content.duckduckgo.com/ip3/radiopaedia.org.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Vet Digital Labs",
+    "title": "Ultrasoundpaedia",
+    "url": "https://ultrasoundpaedia.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/ultrasoundpaedia.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Vet Digital Labs",
+    "title": "Phet Colorado",
+    "url": "https://phet.colorado.edu/en/simulations/filter?type=html",
+    "icon": "https://external-content.duckduckgo.com/ip3/phet.colorado.edu.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Vet Digital Labs",
+    "title": "MolView",
+    "url": "https://molview.org/",
+    "icon": "https://external-content.duckduckgo.com/ip3/molview.org.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Vet Digital Labs",
+    "title": "PathologyOutlines",
+    "url": "https://www.pathologyoutlines.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.pathologyoutlines.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Vet Digital Labs",
+    "title": "Physiopedia",
+    "url": "https://www.physio-pedia.com/index.php?title=Special:GoogleCustomWikiSearch&term=search",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.physio-pedia.com.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Vet Digital Labs",
+    "title": "Ultrasound Cases",
+    "url": "https://www.ultrasoundcases.info/cases/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.ultrasoundcases.info.ico"
+  },
+  {
+    "id": "db",
+    "sub_id": "Vet Digital Labs",
+    "title": "Radiology Assistant",
+    "url": "https://radiologyassistant.nl/",
+    "icon": "https://external-content.duckduckgo.com/ip3/radiologyassistant.nl.ico"
+  }
+]

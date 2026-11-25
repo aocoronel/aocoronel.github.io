@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8" />
+  <title>Coronel's Bookmarks</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="twitter:title" content="Coronel's Bookmarks" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta
+    name="twitter:image"
+    content="https://raw.githubusercontent.com/aocoronel/links/refs/heads/main/assets/links_thumbnail.png"
+  />
+  <link rel="stylesheet" href="style.css" />
+<style>
+:root {
+  --accent: #5ffcfc;
+  --border-accent: #5ffcfc;
+  --background: #050505;
+  --column: rgba(19, 14, 28, 0.5);
+  --box-shadow: rgba(0, 0, 0, 0.3);
+  --button: rgba(19, 14, 28, 0.9);
+  --active-button: rgba(74, 11, 79, 0.5);
+  --title: #0c0c0f;
+  --card: rgba(44, 42, 52, 0.8);
+  --link: #d9d9d9;
+  --text: #d9d9d9;
+}
+
+.ai         { color: #46d9ff; }
+.bash       { color: #2ada2b; }
+.book       { color: #a6e3a1; }
+.c          { color: #659bd3; }
+.code       { color: #7c5cff; }
+.cplusplus  { color: #D84B3A; }
+.css        { color: #214cdc; }
+.cybersec   { color: #fc5f62; }
+.db         { color: #fcae5f; }
+.general    { color: #8720fc; }
+.go         { color: #67d6e4; }
+.html       { color: #f84923; }
+.java       { color: #e02319; }
+.javascript { color: #fdd83f; }
+.lifestyle  { color: #f067fc; }
+.lua        { color: #ffffff; }
+.news       { color: #f4f113; }
+.odin       { color: #0077d2  }
+.python     { color: #244c6e; }
+.ruby       { color: #8b0500; }
+.rust       { color: #fcae5f; }
+.software   { color: #20dbfc; }
+.sql        { color: #0077d2; }
+.typescript { color: #0176c6; }
+.vet        { color: #02f789; }
+.yt         { color: #f60000; }
+.zig        { color: #F7B500  }
+.sub_id_title.about { color: white; }
+
+html {
+  background-color: var(--background);
+  overflow-x: hidden;
+  overflow-y: scroll;
+}
+body {
+  background-color: var(--background);
+  align-items: center;
+  font-family: Ubuntu, Arial, sans-serif;
+  font-size: 14px;
+  margin: 0;
+}
+main {
+  position: fixed;
+  display: contents;
+}
+.sub_id_container {
+  width: 100%;
+  display: contents;
+  margin: 18%;
+}
+.section-selector {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 8px;
+  justify-content: center;
+  overflow-x: scroll;
+  padding: 0 1px;
+  position: fixed;
+  top: 7vh;
+  width: 100%;
+  z-index: 1000;
+}
+.section {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  left: 0;
+  position: absolute;
+  top: calc(100px + 5vh);
+  width: max-content;
+  z-index: 1000;
+}
+button {
+  background-color: var(--button);
+  border: 1px solid var(--border-accent);
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  margin-bottom: 10px;
+  max-width: 100%;
+  min-width: max-content;
+  overflow-x: hidden;
+  padding: 10px 10px;
+  position: relative;
+  text-align: center;
+  transition-duration: 0.4s;
+  white-space: nowrap;
+  width: auto;
+  z-index: 1000;
+}
+button:hover {
+  background-color: var(--accent);
+  color: white;
+  cursor: pointer;
+}
+.hidden {
+  display: none;
+}
+.active {
+  background-color: var(--active-button);
+}
+h2 {
+  background-color: var(--title);
+  border: 1px solid var(--border-accent);
+  border-radius: 10px;
+  box-sizing: border-box;
+  display: none;
+  font-size: 18px;
+  font-weight: bold;
+  justify-content: center;
+  margin: 0;
+  max-width: 100%;
+  overflow: hidden;
+  padding: 10px;
+  position: fixed;
+  top: 10%;
+  transform: translateX(-50%);
+  width: 30%;
+}
+h3 {
+  background-color: var(--title);
+  border: 1px solid var(--border-accent);
+  border-radius: 10px;
+  box-sizing: border-box;
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0;
+  max-width: 100%;
+  overflow: hidden;
+  padding: 10px;
+  text-wrap: nowrap;
+}
+.content-container {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 8px;
+  height: calc(120vh - 50px);
+  justify-content: flex-start;
+  overflow: hidden;
+  padding: 0 10px;
+  position: fixed;
+  width: auto;
+}
+.columns-container {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 85%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  position: fixed;
+  top: 12vh;
+  width: 100%;
+}
+.column {
+  align-content: center;
+  align-items: center;
+  border-radius: 20px;
+  display: flex;
+  display: grid;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 8px;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  justify-content: center;
+  max-width: 1200px;
+  padding: 6px;
+  width: 95%;
+}
+.card {
+  align-items: center;
+  background-color: var(--card);
+  border: 1px solid var(--border-accent);
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  flex: 1;
+  flex-direction: row;
+  justify-content: center;
+  justify-content: flex-start;
+  max-width: 100%;
+  padding: 10px;
+  text-decoration: none;
+  transition: transform 0.3s ease-in-out;
+}
+.card p {
+  white-space: pre-wrap; /* or normal */
+  word-break: break-word;
+}
+.card img {
+  margin-right: 15px;
+  vertical-align: middle;
+  width: 25px;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+strong {
+  color: var(--accent);
+}
+p {
+  margin: 0;
+  color: var(--text);
+  text-align: left;
+}
+@media screen and (max-width: 1024px) {
+  html {
+    height: 100%;
+    min-width: 100vw;
+    width: 100%;
+  }
+  .header {
+    height: 40px;
+  }
+  body {
+    color: white;
+    display: flex;
+    font-size: 20px;
+    padding: 0;
+    width: 100%;
+  }
+  .section-selector {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 8px;
+    justify-content: flex-start;
+    overflow-x: scroll;
+    padding: 0 10px;
+    position: fixed;
+    top: 8vh;
+    width: 100%;
+    z-index: 2000;
+  }
+  .columns-container {
+    height: 85%;
+    top: 15vh;
+  }
+  h3 {
+    text-wrap: wrap;
+  }
+}
+header {
+  background-color: var(--header_background_color);
+  width: 100%;
+  z-index: 1;
+}
+.ctitle {
+  border: none;
+  color: var(--link);
+  float: left;
+  font-size: 26px;
+  font-size: min(12vw - 16px, 26px);
+  font-weight: lighter;
+  text-align: left;
+  padding-top: 5px;
+  text-decoration: none;
+}
+.header_content {
+  margin-bottom: -1px;
+  margin: auto;
+  max-width: 60em;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.nav_item {
+  background-color: var(--header_background_color);
+  float: right;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-top: 5px;
+  text-align: center;
+}
+.nav_item a {
+  color: var(--link);
+  text-decoration: none;
+}
+</style></head>
+
+<body>
+
+<header><div class="header_content">
+  <div class="navbar">
+    <a class="ctitle" href="/">Coronel</a>
+    <div class="nav_item">
+      <a href="/about.html">About</a>
+    </div>
+    <div class="nav_item">
+      <a href="/">Home</a>
+    </div>
+  </div>
+</div></header><br>
+
+<main id="dynamic-content">
+   <div class="section-selector">
+     <button class="book" onclick="switchSection('book')">Books</button>
+     <button class="databases" onclick="switchSection('db')">Databases</button>
+     <button class="news" onclick="switchSection('news')">News</button>
+     <button class="software" onclick="switchSection('software')">Software</button>
+     <button class="code" onclick="switchSection('code')">Programming</button>
+   </div>
+ </main>
+ <div id="content-container"></div>
+
+<noscript>
+  <div
+    style="
+      background-color: #fff3cd;
+      color: #000;
+      padding: 16px;
+      border: 1px solid #ffeeba;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 9999;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      font-family: Arial, sans-serif;
+    "
+  >
+    <p style="margin: 0; font-weight: bold; color: black">
+      ⚠️ JavaScript is disabled in your browser.
+    </p>
+    <p style="margin: 4px 0 0; color: black">
+      This website depends on it, please enable JavaScript.
+    </p>
+  </div>
+</noscript>
+
+<script>
+/* Mappings */
+const jsonMappings = {
+  about: "data/about.json",
+  book: "data/book.json",
+  code: "data/code.json",
+  db: "data/db.json",
+  news: "data/news.json",
+  software: "data/software.json",
+};
+/* Code */
+function switchSection(section) {
+  const jsonFile = jsonMappings[section];
+  if (!jsonFile) {
+    console.error("No JSON file mapped for section:", section);
+    return;
+  }
+
+  let container = document.getElementById("content-container");
+  container.innerHTML = "";
+
+  fetch(jsonFile)
+    .then((response) => response.json())
+    .then((links) => {
+      let groupedLinks = {};
+
+      links.forEach((link) => {
+        if (!groupedLinks[link.id]) groupedLinks[link.id] = {};
+        if (!groupedLinks[link.id][link.sub_id])
+          groupedLinks[link.id][link.sub_id] = [];
+        groupedLinks[link.id][link.sub_id].push(link);
+      });
+
+      Object.keys(groupedLinks)
+        .sort()
+        .forEach((id) => {
+          let sectionDiv = document.createElement("div");
+          sectionDiv.className = "section hidden";
+          sectionDiv.id = id;
+
+          let sectionTitle = document.createElement("h2");
+          sectionTitle.textContent = `${id.toUpperCase()}`;
+          sectionTitle.className = `${id}`;
+          sectionDiv.appendChild(sectionTitle);
+
+          let columnsContainer = document.createElement("div");
+          columnsContainer.className = "columns-container";
+
+          Object.keys(groupedLinks[id])
+            .sort()
+            .forEach((sub_id) => {
+              let subIdContainer = document.createElement("div");
+              subIdContainer.className = "sub_id_container";
+
+              let titleColumn = document.createElement("div");
+              titleColumn.className = "column title_column";
+              let subIdTitle = document.createElement("h3");
+              subIdTitle.className = `sub_id_title ${id}`;
+              subIdTitle.textContent = `${sub_id}`;
+              titleColumn.appendChild(subIdTitle);
+              subIdContainer.appendChild(titleColumn);
+
+              let cardsColumn = document.createElement("div");
+              cardsColumn.className = "column cards_column";
+              groupedLinks[id][sub_id]
+                .sort((a, b) => a.title.localeCompare(b.title))
+                .forEach((link) => {
+                  let a = document.createElement("a");
+                  a.href = link.url;
+                  a.className = "card";
+                  a.innerHTML = `<img src="${link.icon}" width="32"><p>${link.title}</p>`;
+                  cardsColumn.appendChild(a);
+                });
+              subIdContainer.appendChild(cardsColumn);
+
+              columnsContainer.appendChild(subIdContainer);
+            });
+
+          sectionDiv.appendChild(columnsContainer);
+          container.appendChild(sectionDiv);
+        });
+
+      const allSections = document.querySelectorAll(".section");
+      allSections.forEach((section) => section.classList.add("hidden"));
+
+      const targetSection = document.getElementById(section);
+      if (targetSection) {
+        targetSection.classList.remove("hidden");
+      }
+
+      document
+        .querySelectorAll(".section-selector button")
+        .forEach((button) => {
+          button.classList.remove("active");
+        });
+      document
+        .querySelector(`button[onclick="switchSection('${section}')"]`)
+        .classList.add("active");
+    })
+    .catch((error) => {
+      console.error("Error loading JSON file:", error);
+    });
+}
+
+switchSection("about");
+</script></body></html>

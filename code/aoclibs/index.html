@@ -1,0 +1,418 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2026-12-06 Sun 17:52 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="generator" content="Org Mode" />
+<link rel="stylesheet" type="text/css" href="/posts.css" />
+
+<link rel="icon" type="image/x-icon" href="media/favicons/favicon.ico">
+<meta name="twitter:title" content="Augusto Coronel" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image"
+      content="https://raw.githubusercontent.com/aocoronel/aocoronel.github.io/refs/heads/main/media/favicons/banner.png"/>
+<style type="text/css">
+#content { max-width: 60em; margin: auto; }
+.title  { margin-bottom: .2em; }
+.subtitle { text-align: center; font-size: medium; font-weight: bold;
+            margin-top:0; }
+.todo   { font-family: monospace; color: #eba0ac; font-weight: bolder; font-size: 110%; }
+.done   { font-family: monospace; color: #a6e3a1; font-weight: bolder; font-size: 110%; }
+.priority { font-family: monospace; color: #cba6f7; }
+.tag    { background-color: #eee; font-family: monospace;
+          padding: 2px; font-size: 80%; font-weight: normal; }
+.timestamp { color: #bebebe; }
+.timestamp-kwd { color: #5f9ea0; }
+.org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+.org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+.org-center { margin-left: auto; margin-right: auto; text-align: center; }
+.underline { text-decoration: underline; }
+#postamble p, #preamble p { font-size: 90%; margin: .2em; }
+p.verse { margin-left: 3%; }
+pre {
+  border: 1px solid #e6e6e6;
+  padding: 8pt;
+  font-family: monospace;
+  overflow: auto;
+  margin: 1.2em;
+}
+pre.src {
+  position: relative;
+  overflow: auto;
+}
+table { border-collapse:collapse; }
+caption.t-above { caption-side: top; }
+caption.t-bottom { caption-side: bottom; }
+td, th { vertical-align:top;  }
+th.org-right  { text-align: center;  }
+th.org-left   { text-align: center;   }
+th.org-center { text-align: center; }
+td.org-right  { text-align: right;  }
+td.org-left   { text-align: left;   }
+td.org-center { text-align: center; }
+dt { font-weight: bold; }
+.footpara { display: inline; }
+.footdef  { margin-bottom: 1em; }
+.figure { padding: 1em; }
+.figure p { text-align: center; }
+.equation-container {
+  display: table;
+  text-align: center;
+  width: 100%;
+}
+.equation {
+  vertical-align: middle;
+}
+.equation-label {
+  display: table-cell;
+  text-align: right;
+  vertical-align: middle;
+}
+.inlinetask {
+  padding: 10px;
+  border: 2px solid gray;
+  margin: 10px;
+  background: #ffffcc;
+}
+#org-div-home-and-up
+ { text-align: right; font-size: 70%; white-space: nowrap; }
+textarea { overflow-x: auto; }
+.linenr { font-size: smaller }
+.code-highlighted { background-color: #ffff00; }
+.org-info-js_info-navigation { border-style: none; }
+#org-info-js_console-label
+  { font-size: 10px; font-weight: bold; white-space: nowrap; }
+.org-info-js_search-highlight
+  { background-color: #ffff00; color: #000000; font-weight: bold; }
+.org-svg { }
+</style>
+</head>
+<body>
+<div id="preamble" class="status">
+<header><div class="header_content">
+        <div class="navbar">
+          <a class="ctitle" href="/">Coronel</a>
+          <div class="nav_item">
+            <a href="/about.html">About</a>
+          </div>
+          <div class="nav_item">
+            <a href="/">Home</a>
+          </div>
+        </div>
+      </div></header><br>
+</div>
+<div id="content" class="content">
+<div id="outline-container-orgbb232d6" class="outline-2">
+<h2 id="orgbb232d6">aoclibs</h2>
+<div class="outline-text-2" id="text-orgbb232d6">
+<p class="content-desc"><a href="./aoclibs.bundle">Git Bundle</a></p>
+
+<blockquote>
+<p>
+This project is no longer maintained and is provided as git bundle, so do expect this to reflect the last version of the README and links below to don't work.
+</p>
+
+<p>
+I worked on this for over 1 year, while I was being introduced to programming and to the C programming language.
+</p>
+
+<p>
+I currently work in a similar project, but using the Odin programming language. Check out <a href="https://github.com/aocoronel/odd">odd</a>.
+</p>
+</blockquote>
+
+<p>
+I'm the main consumer of this library. As I refuse to write in many modern programming languages, I stick to simplicity of C. However, relying solely in <code>libc</code> and also as I was implementing a tiny standard library in every single project I do in C was becoming very common, I just decided to develop a more robust and feature rich standard library for myself to enjoy programming in C more.
+</p>
+
+<p>
+The goal is to make writing programs in C more enjoyable, and decrease the amount of external third-party dependencies in the project. As of now, <code>aoclibs</code> does only depends on <code>libc</code>, the third-party libraries are vendored in <code>vendor</code>, and in a few places, it uses POSIX specific APIs.
+</p>
+</div>
+<div id="outline-container-orgb9eb3d3" class="outline-3">
+<h3 id="orgb9eb3d3">Who is this library for?</h3>
+<div class="outline-text-3" id="text-orgb9eb3d3">
+<p>
+<code>aoclibs</code> is supposed to be used in new projects, mainly by vendoring the generated <code>aoclibs.h</code> as of the single header stb-style.
+</p>
+
+<p>
+This library is only tested in x86<sub>64</sub> and aarch64 Linux and x86<sub>64</sub> FreeBSD. If you work on Windows this library will certainly not work, not even with MinGW. It might work on MacOS (I can't test it), and I may add support to other operational systems (NetBSD, OpenBSD, Haiku, DragonflyBSD) at some point.
+</p>
+
+<p>
+<code>aoclibs</code> can currently be compiled with C++ without <code>extern "C"</code>. You can use, either C99 or C11 standards.
+</p>
+</div>
+</div>
+<div id="outline-container-org9f1d74c" class="outline-3">
+<h3 id="org9f1d74c">How to use</h3>
+<div class="outline-text-3" id="text-org9f1d74c">
+<div class="org-src-container">
+<pre class="src src-sh"><code><span style="color: #eba0ac;"># </span><span style="color: #eba0ac;">Generate a single header with all the libraries
+</span>cc @build &amp;&amp; ./merge
+<span style="color: #eba0ac;"># </span><span style="color: #eba0ac;">Generate with C++
+</span>c++ @build++ &amp;&amp; ./merge
+</code></pre>
+</div>
+
+<p>
+Supported compilers:
+</p>
+
+<ul class="org-ul">
+<li><b>C++:</b> clang++, g++, fil++</li>
+<li><b>C:</b> clang, gcc, tcc, filcc</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org234f08f" class="outline-3">
+<h3 id="org234f08f">Explore</h3>
+<div class="outline-text-3" id="text-org234f08f">
+<ul class="org-ul">
+<li><a href="./CONVENTION.md">./CONVENTION.md</a></li>
+</ul>
+</div>
+<div id="outline-container-org49937ac" class="outline-4">
+<h4 id="org49937ac">Base libraries</h4>
+<div class="outline-text-4" id="text-org49937ac">
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Library</th>
+<th scope="col" class="org-left">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">alloc.h</td>
+<td class="org-left">Allocator interface</td>
+</tr>
+
+<tr>
+<td class="org-left">base.h</td>
+<td class="org-left">Handful aliases and macros</td>
+</tr>
+
+<tr>
+<td class="org-left">buddy.h</td>
+<td class="org-left">Buddy allocator</td>
+</tr>
+
+<tr>
+<td class="org-left">calculus.h</td>
+<td class="org-left">Math</td>
+</tr>
+
+<tr>
+<td class="org-left">cfg.h</td>
+<td class="org-left">Configuration macros</td>
+</tr>
+
+<tr>
+<td class="org-left">colors.h</td>
+<td class="org-left">Terminal colors</td>
+</tr>
+
+<tr>
+<td class="org-left">cstr.h</td>
+<td class="org-left">C String operations and slices</td>
+</tr>
+
+<tr>
+<td class="org-left">da.h</td>
+<td class="org-left">Heap/stack-based dynamic arrays</td>
+</tr>
+
+<tr>
+<td class="org-left">defer.h</td>
+<td class="org-left">Portable defer</td>
+</tr>
+
+<tr>
+<td class="org-left">file.h</td>
+<td class="org-left">File operations</td>
+</tr>
+
+<tr>
+<td class="org-left">fork.h</td>
+<td class="org-left">Fork high-level wrappers</td>
+</tr>
+
+<tr>
+<td class="org-left">hmap.h</td>
+<td class="org-left">Unordered hashmap</td>
+</tr>
+
+<tr>
+<td class="org-left">io.h</td>
+<td class="org-left">Input/output simple functions</td>
+</tr>
+
+<tr>
+<td class="org-left">libc.h</td>
+<td class="org-left">Most included libc libraries</td>
+</tr>
+
+<tr>
+<td class="org-left">map.h</td>
+<td class="org-left">Ordered map</td>
+</tr>
+
+<tr>
+<td class="org-left">printfc.h</td>
+<td class="org-left">printf() with colors</td>
+</tr>
+
+<tr>
+<td class="org-left">rc.h</td>
+<td class="org-left">String type powered by da.h</td>
+</tr>
+
+<tr>
+<td class="org-left">stack.h</td>
+<td class="org-left">Stack allocator</td>
+</tr>
+
+<tr>
+<td class="org-left">thread.h</td>
+<td class="org-left">Threading framework</td>
+</tr>
+
+<tr>
+<td class="org-left">tunit.h</td>
+<td class="org-left">Test Unit</td>
+</tr>
+
+<tr>
+<td class="org-left">types.h</td>
+<td class="org-left">Forward declared types</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div id="outline-container-org340e322" class="outline-4">
+<h4 id="org340e322">Libraries</h4>
+<div class="outline-text-4" id="text-org340e322">
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Library</th>
+<th scope="col" class="org-left">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">crown.h</td>
+<td class="org-left">Option parsing library</td>
+</tr>
+
+<tr>
+<td class="org-left">fquery.h</td>
+<td class="org-left">"Regex"-like based on functions</td>
+</tr>
+
+<tr>
+<td class="org-left">lexer.h</td>
+<td class="org-left">Simple lexer</td>
+</tr>
+
+<tr>
+<td class="org-left">spinner.h</td>
+<td class="org-left">Simple spinner without allocations</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div id="outline-container-orgb08877c" class="outline-4">
+<h4 id="orgb08877c">Vendored</h4>
+<div class="outline-text-4" id="text-orgb08877c">
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Library</th>
+<th scope="col" class="org-left">Description</th>
+<th scope="col" class="org-left">License</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><a href="https://github.com/tsoding/arena">arena.h</a></td>
+<td class="org-left">Linked-list arena</td>
+<td class="org-left">MIT</td>
+</tr>
+
+<tr>
+<td class="org-left"><a href="https://github.com/Nicoshev/rapidhash">rapidhash</a></td>
+<td class="org-left">General purpose hash function</td>
+<td class="org-left">MIT</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div id="outline-container-org3ed98af" class="outline-3">
+<h3 id="org3ed98af">AI Disclosure</h3>
+<div class="outline-text-3" id="text-org3ed98af">
+<p>
+For transparency, this project is assisted by AI chatbots. The implied definition of the word "assisted", includes consulting AI to review and find bugs exclusively in C code. The implied definition doesn't include generating code by AI to speedup development, nor commit without human revision.
+</p>
+</div>
+</div>
+<div id="outline-container-org4d9d557" class="outline-3">
+<h3 id="org4d9d557">License</h3>
+<div class="outline-text-3" id="text-org4d9d557">
+<p>
+This repository is licensed under the MIT License, allowing for extensive use, modification, copying, and distribution.
+</p>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<footer>
+      <div class="footer_content">
+        <span style="padding-right: 15px; text-wrap: auto">
+          <p>
+            © 2025
+            <a href="https://github.com/aocoronel/">Augusto Coronel.</a>
+            <a href="https://creativecommons.org/licenses/by/4.0/"
+              >All rights reserved.</a
+            >
+          </p>
+        </span>
+      </div>
+    </footer>
+</div>
+</body>
+</html>

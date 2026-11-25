@@ -1,0 +1,86 @@
+[
+  {
+    "id": "book",
+    "sub_id": "Programming",
+    "title": "Free Programming Books",
+    "url": "https://github.com/EbookFoundation/free-programming-books#readme",
+    "icon": "https://external-content.duckduckgo.com/ip3/github.com.ico"
+  },
+  {
+    "id": "book",
+    "sub_id": "Cybersecurity",
+    "title": "Gray Hat Hacking",
+    "url": "https://pages.cs.wisc.edu/~ace/media/gray-hat-hacking.pdf",
+    "icon": "https://external-content.duckduckgo.com/ip3/pages.cs.wisc.edu.ico"
+  },
+  {
+    "id": "book",
+    "sub_id": "Computer Science",
+    "title": "DCIC",
+    "url": "https://dcic-world.org/",
+    "icon": "https://external-content.duckduckgo.com/ip3/dcic-world.org.ico"
+  },
+  {
+    "id": "book",
+    "sub_id": "Computer Science",
+    "title": "UNL - Computer Science I",
+    "url": "https://cse.unl.edu/~cbourke/ComputerScienceOne.pdf",
+    "icon": "https://external-content.duckduckgo.com/ip3/cse.unl.edu.ico"
+  },
+  {
+    "id": "book",
+    "sub_id": "Computer Science",
+    "title": "UNL - Computer Scince II",
+    "url": "https://cse.unl.edu/~cbourke/ComputerScienceTwo.pdf",
+    "icon": "https://external-content.duckduckgo.com/ip3/cse.unl.edu.ico"
+  },
+  {
+    "id": "book",
+    "sub_id": "Programming",
+    "title": "Use the Index, Luke!",
+    "url": "https://use-the-index-luke.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/use-the-index-luke.com.ico"
+  },
+  {
+    "id": "book",
+    "sub_id": "General",
+    "title": "Mind Expand Books",
+    "url": "https://github.com/hackerkid/Mind-Expanding-Books#readme",
+    "icon": "https://external-content.duckduckgo.com/ip3/github.com.ico"
+  },
+  {
+    "id": "book",
+    "sub_id": "Programming",
+    "title": "Online Programming Books",
+    "url": "https://www.onlineprogrammingbooks.com/categories/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.onlineprogrammingbooks.com.ico"
+  },
+  {
+    "id": "book",
+    "sub_id": "Programming",
+    "title": "Flavio Copes: Programming",
+    "url": "https://flaviocopes.com/access/",
+    "icon": "https://external-content.duckduckgo.com/ip3/flaviocopes.com.ico"
+  },
+  {
+    "id": "book",
+    "sub_id": "Medicine",
+    "title": "NCBI - Free Online Books",
+    "url": "https://www.ncbi.nlm.nih.gov/books/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.ncbi.nlm.nih.gov.ico"
+  },
+  {
+    "id": "book",
+    "sub_id": "Medicine",
+    "title": "NCBI - Books",
+    "url": "https://www.ncbi.nlm.nih.gov/books/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.ncbi.nlm.nih.gov.ico"
+  },
+  {
+    "id": "book",
+    "sub_id": "Microbiology",
+    "title": "NCBI - Medical Microbiology",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK7795/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.ncbi.nlm.nih.gov.ico"
+  }
+]

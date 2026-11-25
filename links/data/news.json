@@ -1,0 +1,198 @@
+[
+  {
+    "id": "news",
+    "sub_id": "Tech related",
+    "title": "AlternativeTo",
+    "url": "https://alternativeto.net/",
+    "icon": "https://external-content.duckduckgo.com/ip3/alternativeto.net.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Tech related",
+    "title": "CyberInsider",
+    "url": "https://cyberinsider.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/cyberinsider.com.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "General stuff",
+    "title": "ArsTechnica",
+    "url": "https://arstechnica.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/arstechnica.com.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Tech related",
+    "title": "EFF",
+    "url": "https://eff.org/",
+    "icon": "https://external-content.duckduckgo.com/ip3/eff.org.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Tech related",
+    "title": "The Hacker News",
+    "url": "https://thehackernews.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/thehackernews.com.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Tech related",
+    "title": "Phoronix",
+    "url": "https://www.phoronix.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.phoronix.com.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "General stuff",
+    "title": "BBC News",
+    "url": "https://www.bbc.com/news",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.bbc.com.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "General stuff",
+    "title": "TED",
+    "url": "https://www.youtube.com/channel/UCAuUUnT6oDeKwE6v1NGQxug",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.youtube.com.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Cool blogs",
+    "title": "Myself",
+    "url": "https://aocoronel.github.io/",
+    "icon": "https://external-content.duckduckgo.com/ip3/aocoronel.codeberg.page.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Cool blogs",
+    "title": "Sewn",
+    "url": "https://sewn.moe",
+    "icon": "https://external-content.duckduckgo.com/ip3/sewn.moe.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Cool blogs",
+    "title": "Orhun Parmaksız",
+    "url": "https://blog.orhun.dev/",
+    "icon": "https://external-content.duckduckgo.com/ip3/blog.orhun.dev.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Cool blogs",
+    "title": "Andrew Kelley",
+    "url": "https://andrewkelley.me/",
+    "icon": "https://external-content.duckduckgo.com/ip3/andrewkelley.me.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Cool blogs",
+    "title": "Davyster",
+    "url": "https://dayvster.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/dayvster.com.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Cool blogs",
+    "title": "Piotr Zanieski",
+    "url": "https://cloudrumble.net/",
+    "icon": "https://external-content.duckduckgo.com/ip3/cloudrumble.net.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Cool blogs",
+    "title": "Tony Banters",
+    "url": "https://www.tonybtw.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.tonybtw.com.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Cool blogs",
+    "title": "Linkarzu",
+    "url": "https://linkarzu.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/linkarzu.com.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Cool blogs",
+    "title": "Joshua Blais",
+    "url": "https://joshblais.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/joshblais.com.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Cool blogs",
+    "title": "Luke Smith",
+    "url": "https://lukesmith.xyz/",
+    "icon": "https://external-content.duckduckgo.com/ip3/lukesmith.xyz.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Cool blogs",
+    "title": "Pierre Zemb",
+    "url": "https://pierrezemb.fr/",
+    "icon": "https://external-content.duckduckgo.com/ip3/pierrezemb.fr.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Cool blogs",
+    "title": "Zay Netro",
+    "url": "https://zaynetro.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/zaynetro.com.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Veterinary Medicine",
+    "title": "VetTimes",
+    "url": "https://www.vettimes.com/vet/vets",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.vettimes.com.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Veterinary Medicine",
+    "title": "Vet Cornell",
+    "url": "https://www.vet.cornell.edu/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.vet.cornell.edu.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Veterinary Medicine",
+    "title": "Clinician's Brief",
+    "url": "https://www.cliniciansbrief.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.cliniciansbrief.com.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Veterinary Medicine",
+    "title": "TotalVet",
+    "url": "https://total.vet/",
+    "icon": "https://external-content.duckduckgo.com/ip3/total.vet.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Veterinary Medicine",
+    "title": "Today's Vet Business",
+    "url": "https://todaysveterinarybusiness.com/veterinary-vet/",
+    "icon": "https://external-content.duckduckgo.com/ip3/todaysveterinarybusiness.com.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Veterinary Medicine",
+    "title": "DVM360",
+    "url": "https://www.dvm360.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.dvm360.com.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Veterinary Medicine",
+    "title": "VetGirl",
+    "url": "https://vetgirlontherun.com/",
+    "icon": "https://external-content.duckduckgo.com/ip3/vetgirlontherun.com.ico"
+  },
+  {
+    "id": "news",
+    "sub_id": "Veterinary Medicine",
+    "title": "World Health Organization",
+    "url": "https://www.who.int/",
+    "icon": "https://external-content.duckduckgo.com/ip3/www.who.int.ico"
+  }
+]

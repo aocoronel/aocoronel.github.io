@@ -250,7 +250,7 @@ a {
   color: var(--blue);
 }
 .navbar {
-  height: 30px;
+  height: 35px;
 }
 .nav_item {
   background-color: var(--header_background_color);
