@@ -1,10 +1,15 @@
 pre {
-  background-color: #070707;
+  background-color: #eba0ac;
   color: #ffffff;
   max-width: auto;
   margin: 0 !important;
 }
 code {
+  background-color: #070707;
+  color: #eba0ac;
+}
+
+.org-src-container code {
   background-color: #070707;
   color: #ffffff;
 }

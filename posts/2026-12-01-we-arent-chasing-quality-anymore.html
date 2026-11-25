@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2026-12-01 Tue 13:15 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>We aren't chasing quality anymore</title>
+<meta name="author" content="Augusto Coronel" />
+<meta name="description" content="It's even worse, when we see inovation goes the same route" />
+<meta name="generator" content="Org Mode" />
+<link rel="stylesheet" type="text/css" href="/posts.css" />
+<meta name="twitter:title" content="Augusto Coronel" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image"
+      content="https://raw.githubusercontent.com/aocoronel/aocoronel.github.io/refs/heads/main/media/favicons/banner.png"/>
+<style type="text/css">
+#content { max-width: 60em; margin: auto; }
+.title  { margin-bottom: .2em; }
+.subtitle { text-align: center; font-size: medium; font-weight: bold;
+            margin-top:0; }
+.todo   { font-family: monospace; color: #eba0ac; font-weight: bolder; font-size: 110%; }
+.done   { font-family: monospace; color: #a6e3a1; font-weight: bolder; font-size: 110%; }
+.priority { font-family: monospace; color: #cba6f7; }
+.tag    { background-color: #eee; font-family: monospace;
+          padding: 2px; font-size: 80%; font-weight: normal; }
+.timestamp { color: #bebebe; }
+.timestamp-kwd { color: #5f9ea0; }
+.org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+.org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+.org-center { margin-left: auto; margin-right: auto; text-align: center; }
+.underline { text-decoration: underline; }
+#postamble p, #preamble p { font-size: 90%; margin: .2em; }
+p.verse { margin-left: 3%; }
+pre {
+  border: 1px solid #e6e6e6;
+  padding: 8pt;
+  font-family: monospace;
+  overflow: auto;
+  margin: 1.2em;
+}
+pre.src {
+  position: relative;
+  overflow: auto;
+}
+table { border-collapse:collapse; }
+caption.t-above { caption-side: top; }
+caption.t-bottom { caption-side: bottom; }
+td, th { vertical-align:top;  }
+th.org-right  { text-align: center;  }
+th.org-left   { text-align: center;   }
+th.org-center { text-align: center; }
+td.org-right  { text-align: right;  }
+td.org-left   { text-align: left;   }
+td.org-center { text-align: center; }
+dt { font-weight: bold; }
+.footpara { display: inline; }
+.footdef  { margin-bottom: 1em; }
+.figure { padding: 1em; }
+.figure p { text-align: center; }
+.equation-container {
+  display: table;
+  text-align: center;
+  width: 100%;
+}
+.equation {
+  vertical-align: middle;
+}
+.equation-label {
+  display: table-cell;
+  text-align: right;
+  vertical-align: middle;
+}
+.inlinetask {
+  padding: 10px;
+  border: 2px solid gray;
+  margin: 10px;
+  background: #ffffcc;
+}
+#org-div-home-and-up
+ { text-align: right; font-size: 70%; white-space: nowrap; }
+textarea { overflow-x: auto; }
+.linenr { font-size: smaller }
+.code-highlighted { background-color: #ffff00; }
+.org-info-js_info-navigation { border-style: none; }
+#org-info-js_console-label
+  { font-size: 10px; font-weight: bold; white-space: nowrap; }
+.org-info-js_search-highlight
+  { background-color: #ffff00; color: #000000; font-weight: bold; }
+.org-svg { }
+</style>
+</head>
+<body>
+<div id="preamble" class="status">
+<header><div class="header_content">
+        <div class="navbar">
+          <a class="ctitle" href="/">Coronel</a>
+          <div class="nav_item">
+            <a href="/about.html">About</a>
+          </div>
+          <div class="nav_item">
+            <a href="/">Home</a>
+          </div>
+        </div>
+      </div></header><br>
+</div>
+<div id="content" class="content">
+<h1 class="title">We aren't chasing quality anymore</h1>
+<p>
+I don't only see it on tech, but on music, art, books, education, health, food, and even politics. None of these strive to be excellent anymore. Technology doesn't progress, new music are boring, arts are being bonked down by AI generated images, books takes 300 pages to mean a sentence, education fails to provide the basic, that was already basic, health underestimates symptoms to generic low risk health issues, food give poor nutrition, and politics work against the benefit of the majority.
+</p>
+
+<p>
+Critic people from these other fields can talk better on it, than me. For now, let's rant on how incomprehensible amounts of human energy are wasted to make low quality software, and how it lowers the quality of other software as well.
+</p>
+
+<p>
+One project that I've used for two years is <code>zoxide</code>, described as the "smart cd". One curious day I looked up the source code to see what were they doing, and I disagreed with every part of it. It's implemented in 3600 lines of code. It's even weirder, that I implemented a similar program in 382 lines of Odin, that does exactly the same thing. Not only to mention the excess in code that isn't scaling with the amount features zoxide has, but also what it depends to be a thing. For example, one of zoxide's dependencies is <code>clap</code>, which by itself has more than 60k lines of code, for doing <b>WHAT?</b> Just for "command-line argument parsing". This is an atrocity. Just for you to have an idea: a basic <code>std::env::args()</code> returns <code>Args</code>, and iteraring over it gives the same as C's <code>argc</code> and <code>argv</code>, then just compare strings with strings. Why does it need so much code, and even compile-time execution to do such a simple task? Even if it was "fast", but it doesn't explain why <code>clap</code> has this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-rust"><code>pub fn defer(self, deferred: fn(Command) -&gt; Command) -&gt; Command
+</code></pre>
+</div>
+
+<blockquote>
+<p>
+Delay initialization for parts of the Command
+</p>
+
+<p>
+This is useful for large applications to delay definitions of subcommands until they are being invoked.
+</p>
+</blockquote>
+
+<p>
+Very "efficient" design, if you needed to make this, I guess.
+</p>
+
+<p>
+And, yeah, of course. One of clap consider itself to be is to be "simple to use". Is it? Let's take a code piece from zoxide.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-rust"><code> use clap::{Parser, Subcommand, ValueEnum, ValueHint};
+
+struct HelpTemplate;
+
+impl IntoResettable&lt;StyledStr&gt; for HelpTemplate {
+      fn into_resettable(self) -&gt; Resettable&lt;StyledStr&gt; {
+    color_print::cstr!("\
+  {before-help}&lt;bold&gt;&lt;underline&gt;{name} {version}&lt;/underline&gt;&lt;/bold&gt;
+  {author}
+  https://github.com/ajeetdsouza/zoxide
+
+  {about}
+
+  {usage-heading}
+  {tab}{usage}
+
+  {all-args}{after-help}
+
+  &lt;bold&gt;&lt;underline&gt;Environment variables:&lt;/underline&gt;&lt;/bold&gt;
+  {tab}&lt;bold&gt;_ZO_DATA_DIR&lt;/bold&gt;        {tab}Path for zoxide data files
+  {tab}&lt;bold&gt;_ZO_ECHO&lt;/bold&gt;            {tab}Print the matched directory before navigating to it when set to 1
+  {tab}&lt;bold&gt;_ZO_EXCLUDE_DIRS&lt;/bold&gt;    {tab}List of directory globs to be excluded
+  {tab}&lt;bold&gt;_ZO_FZF_OPTS&lt;/bold&gt;        {tab}Custom flags to pass to fzf
+  {tab}&lt;bold&gt;_ZO_MAXAGE&lt;/bold&gt;          {tab}Maximum total age after which entries start getting deleted
+  {tab}&lt;bold&gt;_ZO_RESOLVE_SYMLINKS&lt;/bold&gt;{tab}Resolve symlinks when storing paths").into_resettable()
+    }
+}
+</code></pre>
+</div>
+
+<p>
+All of this was to generate <code>zoxide</code>'s help message. Did you really needed to parse all of this string, just to let your fellow <code>zoxide</code> developer customize the help message?
+</p>
+
+<p>
+In my <code>gim</code> program, the only current program using my own flag parsing library, generates the help message the following way:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-odin"><code><span style="color: #c7c7c7;">fmt</span>.<span style="color: #5ffcfc;">println</span>(<span style="color: #a6e3a1;">"Usage:"</span>, <span style="color: #c7c7c7;">flags</span>.<span style="color: #5ffcfc;">get_args</span>()[0], <span style="color: #a6e3a1;">"[option]"</span>, <span style="color: #a6e3a1;">"command"</span>)
+<span style="color: #c7c7c7;">fmt</span>.<span style="color: #5ffcfc;">println</span>(<span style="color: #a6e3a1;">"Commands:"</span>)
+<span style="color: #c7c7c7;">flags</span>.<span style="color: #5ffcfc;">usage</span>(<span style="color: #c7c7c7;">cmds</span>)
+<span style="color: #c7c7c7;">fmt</span>.<span style="color: #5ffcfc;">println</span>(<span style="color: #a6e3a1;">"Options:"</span>)
+<span style="color: #c7c7c7;">flags</span>.<span style="color: #5ffcfc;">usage</span>(<span style="color: #c7c7c7;">opts</span>)
+</code></pre>
+</div>
+
+<p>
+Even the parenthesis are aligned&hellip; jokes aside.
+</p>
+
+<p>
+The library provides <code>flags.usage</code> as a opt-in convenience flag listing, and everything in between is still done by the user. The library was made to parse flags, and can be reused for commands as well, and everything is done in 2878 lines of code.
+</p>
+
+<p>
+The whole point is: stop making high level APIs and then try to give the user more options by writing more code! Just write less code altogether, by stopping to do <b>EVERYTHING</b> for your user. Your user isn't a blockhead.
+</p>
+
+<p>
+One good example is <code>curl</code>. Curl provides <code>libcurl</code>, which let's you do an infinity of things, but for the sake of convenience, they made <code>easycurl</code>. The high level API is opt-in, rather than enforcement, because they know that making just a high level API will exclude edge cases that the user might have, and to give such features, more code has to be written, and it could also potentially degrade the quality and performance from the library, and make it more exploitable.
+</p>
+
+<p>
+And taking the momentum of <code>curl</code>, let's talk about this: <a href="https://github.com/kov/curl">kov/curl</a>. Let's understand the magnitude of what we are talking. We are talking about a library created in 1996 using the C programming language, maintained for three decades to support 29 platforms, and licensed under the permissive MIT license. Not only this is a huge dependable software, but through many years it had a bug bounty and several security audits. It's not such simply replaceable. A lot of effort has to be done to make something better than <code>curl</code>. So what is <code>kov</code> doing?
+</p>
+
+<p>
+The reason:
+</p>
+
+<blockquote>
+<p>
+The reason for the rewrite is the language. curl's security history is mostly memory-safety bugs, bare integers taken for one another, and state that outlived what it described.
+</p>
+</blockquote>
+
+<p>
+So the reason is that Rust is supposedly memory-safe, and C is not. I'm not saying C is memory-safe, though. Thus, Rust is better than C, so just rewrite it. And what makes this possible? It's AI. Same reason for the <code>mold</code> linker rewrite in Rust. Exactly same reason and motivation, while people always avoid the borrow checker and inherently make their software unsafe. I already talked about it. Rust's safety system is a promise system, and anyone can declare a function full of unsafe, a safe function. People always say: "the borrow checker is amazing, and it forces me to write code this way, which is a good practice", and what they did was to avoid the borrow checker, and they found a solution that is often done in other languages like C.
+</p>
+
+<p>
+This rewrite has no benefits, and doesn't make <code>curl</code> better, except for the religious rewrite pattern that wastes energy, and makes software overcomplicated with abstract problems.
+</p>
+
+<p>
+Is my list over? We still didn't talk about <code>turso</code>. Turso is a SQLite3 rewrite in Rust. Let's understand the magnitude of what we are talking. We are talking about a library created in 2000 using the C programming language, maintained for 26 years to support maybe not less than curl, and it's licensed as public-domain. Likely every device in the world has at least one SQLite database on it. SQLite3 powers <code>fossil</code>, and <code>fossil</code> powers SQLite3. A lot of effort has to be done to make something better than <code>sqlite3</code>. So what is <code>turso</code> doing?
+</p>
+
+<blockquote>
+<p>
+The database wasn't built for a world where every agent wants its own.
+</p>
+
+<p>
+For decades, the default has been one big database per application.
+</p>
+</blockquote>
+
+<p>
+Are we talking about MariaDB? Postgres? Firebird? Why aren't you complaining about SQLite3 limitations?
+</p>
+
+<blockquote>
+<p>
+SQLite-compatible
+</p>
+</blockquote>
+
+<p>
+Yeah, it's just a rewrite. And also the last interesting thing about their homepage. And if you look up the source code, it's poorly documented. Not EVEN close to the effort the SQLite3 developers put. Turso is powered by depedencies like <code>clap</code>, <code>criterion</code>, <code>tokio</code>, <code>serde</code>, and the funny <code>rusqlite</code> in a SQLite3 rewrite. Just bloatware.
+</p>
+
+<p>
+Just the structure to compile turso, it's an absolute pain, commpared to the SQLite3 amalgamation, where <code>cc -c sqlite3.c</code> is enough. Rust projects that use cargo, often are organized in several workspaces, and each file in Rust is isolated and can have N levels of modules. It's impressive how people managed to overcomplicate code organization, from the original simple namespace problem.
+</p>
+
+<p>
+Software doesn't improve, but it also gets worse. These projects arrive to clone what was already done in the past in a shiny new language, and throw some nonsense "memory-safe" excuses to get more market, instead of making new technologies. That's where we are at.
+</p>
+
+<p>
+Computer science, OSes, databases, threadding, SIMD, programming languages, instant messaging, package managers and so many more aren't solved problems. They can improve, but it's frozen and now decaying.
+</p>
+
+<p>
+Hope this rant was useful to you. The goal is to be a constructive critic, based on simplifying things, rather than making more complex, because it's a belief, and not a technical decision. Remember, remove more code than you add.
+</p>
+</div>
+<div id="postamble" class="status">
+<p class="license">
+     This post is licensed under
+     <a class="license" href="https://creativecommons.org/licenses/by/4.0/">
+     CC BY 4.0</a>
+     by the author.
+     </p><footer>
+      <div class="footer_content">
+        <a
+          href="https://github.com/aocoronel"
+          class="glass-btn !px-3"
+          target="_blank"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="22"
+            height="22"
+            fill="var(--blue)"
+            viewBox="0 0 256 256"
+          >
+            <title>GitHub</title>
+            <path
+              d="M208,104v8a48,48,0,0,1-48,48H136a32,32,0,0,1,32,32v40H104V192a32,32,0,0,1,32-32H112a48,48,0,0,1-48-48v-8a49.28,49.28,0,0,1,8.51-27.3A51.92,51.92,0,0,1,76,32a52,52,0,0,1,43.83,24h32.34A52,52,0,0,1,196,32a51.92,51.92,0,0,1,3.49,44.7A49.28,49.28,0,0,1,208,104Z"
+              opacity="0.2"
+            ></path>
+            <path
+              d="M208.3,75.68A59.74,59.74,0,0,0,202.93,28,8,8,0,0,0,196,24a59.75,59.75,0,0,0-48,24H124A59.75,59.75,0,0,0,76,24a8,8,0,0,0-6.93,4,59.78,59.78,0,0,0-5.38,47.68A58.14,58.14,0,0,0,56,104v8a56.06,56.06,0,0,0,48.44,55.47A39.8,39.8,0,0,0,96,192v8H72a24,24,0,0,1-24-24A40,40,0,0,0,8,136a8,8,0,0,0,0,16,24,24,0,0,1,24,24,40,40,0,0,0,40,40H96v16a8,8,0,0,0,16,0V192a24,24,0,0,1,48,0v40a8,8,0,0,0,16,0V192a39.8,39.8,0,0,0-8.44-24.53A56.06,56.06,0,0,0,216,112v-8A58,58,0,0,0,208.3,75.68ZM200,112a40,40,0,0,1-40,40H112a40,40,0,0,1-40-40v-8a41.74,41.74,0,0,1,6.9-22.48A8,8,0,0,0,80,73.83a43.81,43.81,0,0,1,.79-33.58,43.88,43.88,0,0,1,32.32,20.06A8,8,0,0,0,119.82,64h32.35a8,8,0,0,0,6.74-3.69,43.87,43.87,0,0,1,32.32-20.06A43.81,43.81,0,0,1,192,73.83a8.09,8.09,0,0,0,1,7.65A41.76,41.76,0,0,1,200,104Z"
+            ></path></svg
+        ></a>
+        <a href="/feed.xml" target="_blank">
+          <svg
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            id="Layer_1"
+            data-name="Layer 1"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <title>RSS Feeds</title>
+            <defs>
+              <style>
+                .cls-1 {
+                  fill: none;
+                  stroke: var(--blue);
+                  stroke-miterlimit: 10;
+                  stroke-width: 1.91px;
+                }
+              </style>
+            </defs>
+            <path class="cls-1" d="M6.27,11.05A6.68,6.68,0,0,1,13,17.73" />
+            <path class="cls-1" d="M6.27,6.27A11.46,11.46,0,0,1,17.73,17.73" />
+            <circle class="cls-1" cx="7.23" cy="16.77" r="0.95" />
+            <rect class="cls-1" x="1.5" y="1.5" width="21" height="21" />
+          </svg>
+        </a>
+        <span style="padding-right: 15px; text-wrap: auto">
+          <p>
+            © 2025
+            <a href="https://github.com/aocoronel/">Augusto Coronel.</a>
+            <a href="https://creativecommons.org/licenses/by/4.0/"
+              >All rights reserved.</a
+            >
+          </p>
+        </span>
+      </div>
+    </footer>
+</div>
+</body>
+</html>
