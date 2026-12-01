@@ -14,8 +14,8 @@
   <link></link>
   <description><![CDATA[Latest posts from Augusto Coronel]]></description>
   <language>en</language>
-  <pubDate>Wed, 25 Nov 2026 09:33:31 -0300</pubDate>
-  <lastBuildDate>Wed, 25 Nov 2026 09:33:31 -0300</lastBuildDate>
+  <pubDate>Tue, 01 Dec 2026 13:25:23 -0300</pubDate>
+  <lastBuildDate>Tue, 01 Dec 2026 13:25:23 -0300</lastBuildDate>
   <generator>Emacs 31.1 Org-mode 9.8.7</generator>
   <webMaster>aocoronelx@gmail.com (Augusto Coronel)</webMaster>
   <image>
@@ -25,11 +25,23 @@
   </image>
 
   <item>
+    <title>We aren't chasing quality anymore</title>
+    <link>.//posts/2026-12-01-we-arent-chasing-quality-anymore.html</link>
+    <author>aocoronelx@gmail.com (Augusto Coronel)</author>
+    <guid isPermaLink="false">.//posts/2026-12-01-we-arent-chasing-quality-anymore.html</guid>
+    <pubDate>Tue, 01 Dec 2026 13:25:00 -0300</pubDate>
+
+    <description><![CDATA[<p>
+It's even worse, when we see inovation goes the same route
+</p>
+]]></description>
+  </item>
+  <item>
     <title>Threadding isn't hard</title>
     <link>.//posts/2026-11-25-threading-is-hard.html</link>
     <author>aocoronelx@gmail.com (Augusto Coronel)</author>
     <guid isPermaLink="false">.//posts/2026-11-25-threading-is-hard.html</guid>
-    <pubDate>Tue, 24 Nov 2026 23:49:00 -0300</pubDate>
+    <pubDate>Tue, 01 Dec 2026 13:25:00 -0300</pubDate>
 
     <description><![CDATA[<p>
 Threadding is very hard
@@ -41,7 +53,7 @@ Threadding is very hard
     <link>.//posts/2026-11-24-fossil.html</link>
     <author>aocoronelx@gmail.com (Augusto Coronel)</author>
     <guid isPermaLink="false">.//posts/2026-11-24-fossil.html</guid>
-    <pubDate>Tue, 24 Nov 2026 23:49:00 -0300</pubDate>
+    <pubDate>Tue, 01 Dec 2026 13:25:00 -0300</pubDate>
 
     <description><![CDATA[<p>
 An alternative to git
@@ -53,7 +65,7 @@ An alternative to git
     <link>.//posts/2026-09-20-my-learning-theory.html</link>
     <author>aocoronelx@gmail.com (Augusto Coronel)</author>
     <guid isPermaLink="false">.//posts/2026-09-20-my-learning-theory.html</guid>
-    <pubDate>Tue, 24 Nov 2026 23:49:00 -0300</pubDate>
+    <pubDate>Tue, 01 Dec 2026 13:25:00 -0300</pubDate>
 
     <description><![CDATA[<p>
 I always wanted to make a tool to aid on learning, but I don't need to do it
@@ -65,7 +77,7 @@ I always wanted to make a tool to aid on learning, but I don't need to do it
     <link>.//posts/2026-09-02-i-like-rust.html</link>
     <author>aocoronelx@gmail.com (Augusto Coronel)</author>
     <guid isPermaLink="false">.//posts/2026-09-02-i-like-rust.html</guid>
-    <pubDate>Tue, 24 Nov 2026 23:49:00 -0300</pubDate>
+    <pubDate>Tue, 01 Dec 2026 13:25:00 -0300</pubDate>
 
     <description><![CDATA[<p>
 I like Rust so much, I regret not rewritting my Rust projects to another language earlier
@@ -77,22 +89,10 @@ I like Rust so much, I regret not rewritting my Rust projects to another languag
     <link>.//posts/2026-08-05-im-done-with-c.html</link>
     <author>aocoronelx@gmail.com (Augusto Coronel)</author>
     <guid isPermaLink="false">.//posts/2026-08-05-im-done-with-c.html</guid>
-    <pubDate>Tue, 24 Nov 2026 23:49:00 -0300</pubDate>
+    <pubDate>Tue, 01 Dec 2026 13:25:00 -0300</pubDate>
 
     <description><![CDATA[<p>
 After keep pushing it, I'm done
-</p>
-]]></description>
-  </item>
-  <item>
-    <title>Valid C</title>
-    <link>.//posts/2026-07-11-valid-c.html</link>
-    <author>aocoronelx@gmail.com (Augusto Coronel)</author>
-    <guid isPermaLink="false">.//posts/2026-07-11-valid-c.html</guid>
-    <pubDate>Tue, 24 Nov 2026 23:49:00 -0300</pubDate>
-
-    <description><![CDATA[<p>
-Why I like C so much, and what things don't make me want to stay.
 </p>
 ]]></description>
   </item>
